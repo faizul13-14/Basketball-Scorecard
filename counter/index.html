@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div id="sc">
+        <h1 id="heading">BASKETBALL SCORECARD</h1>
+        <h1 id="timer"></h1>
+        <div id="teams">
+            <div class="teamA">
+                <h1>HOME</h1>
+                <h2 id="taname">LA Lakers</h2>
+                <p id="pointA">0</p>
+                <div id="addpointsA">
+                    <button id="plus1A" onclick="add1A()">+1</button>
+                    <button id="plus2A" onclick="add2A()">+2</button>
+                    <button id="plus3A" onclick="add3A()">+3</button>
+                </div>
+            </div>
+            <div class="period">
+                <h1>PERIOD</h1>
+                <div>
+                    <p id="period-el">1</p>
+                </div>
+                <div id="periodsc">
+                    <button id="periodPlus" onclick="add1C()">+1</button>
+                    <button id="periodMinus" onclick="sub1C()">-1</button>
+                </div>
+            </div>
+            <div class="teamB">
+                <h1>GUEST</h1>
+                <h2 id="tbname">C BULLS</h2>
+                <p id="pointB">0</p>
+                <div id="addpointsB">
+                    <button id="plus1B" onclick="add1B()">+1</button>
+                    <button id="plus2B" onclick="add2B()">+2</button>
+                    <button id="plus3B" onclick="add3B()">+3</button>
+                </div>
+            </div>
+        </div>
+        <div>
+                <button id="restart-el" onclick="restart()">RESTART</button>
+            </div>
+        <script src="index.js"></script>
+        </div>
+    </body>
+</html>

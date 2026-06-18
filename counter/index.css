@@ -1,0 +1,114 @@
+@font-face {
+    font-family: Scores;
+    src: url(../digital-7.ttf);
+}
+@font-face {
+    font-family: Scorecd;
+    src: url(../Kabisat\ Demo-ItalicTall.ttf);
+}
+@font-face {
+    font-family: Textnormal;
+    src: url(../Rushblade.ttf);
+}
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0b132b;
+}
+#tim{
+    font-family: Textnormal;
+    color: yellow;
+    text-shadow: 3px 3px 5px black;
+    font-size: xx-large;
+}
+#teams{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    width:100%;
+}
+#heading{
+    font-family: Scorecd;
+    display: block;
+    background-color: #dfd115;
+    border: 10px solid #000436;
+    padding: 30px 30px;
+    font-family: Scorecd;
+    color: rgb(139, 0, 0);
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0);
+    border-radius: 6px;
+}
+button{
+    background:#1065c7;
+    font-family: Scores;
+    color:white;
+    border:2px solid darkblue;
+    padding:10px 15px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:1rem;
+}
+
+button:hover{
+    background:#001f5b;
+}
+.teamA, .teamB,.period{
+    background-color: #001f5b;
+    font-family: Textnormal;
+    border-radius: 6px;
+    border: 3px solid yellow;
+    padding: 20px 40px;
+}
+#periodsc{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#period-el,
+#pointA,
+#pointB {
+    background-color: #0c4f9d;
+    color: yellow;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 2rem;
+    font-family: Scores;
+    min-width: 80px;
+    text-align: center;
+}
+#sc{
+    text-align: center;
+    background:#1065c7;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    max-width:900px;
+    width:90%;
+}
+#taname{
+    font-size: x-large;
+    color: #4b1569;
+    text-shadow: 2px 2px 2px #eeaf2c;
+}
+#tbname{
+    font-size: x-large;
+    color: #ce1141;
+    text-shadow: 2px 2px 2px #ffffff;
+}
+#restart-el{
+    background-color: red;
+    color: yellow;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 2rem;
+    font-family: Scores;
+    min-width: 80px;
+    text-align: center;
+}
+h1{
+    color: #dfd115;
+    text-shadow: 2px 2px 2px black;
+}
